@@ -1,4 +1,5 @@
-# Engineering Mechanics I: Chapter 2 Search
+# Semantic Search System
+## For Engineering Mechanics I: Chapter 2 Search
 
 A small, reproducible comparison of keyword, semantic, and hybrid retrieval on the supplied **30-document** Engineering Mechanics I - Chapter 2: Force Systems collection. The original documents remain in `data/chapter2.jsonl` with their IDs and text intact. The test queries and relevance labels are in `data/queries.jsonl`.
 
