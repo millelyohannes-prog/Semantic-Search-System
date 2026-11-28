@@ -1,0 +1,945 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "document_count": 30,
+  "query_count": 12,
+  "metrics": {
+    "TF-IDF": {
+      "hit_rate_at_3": 0.9166666666666666,
+      "mrr_at_3": 0.9166666666666666
+    },
+    "Semantic": {
+      "hit_rate_at_3": 0.9166666666666666,
+      "mrr_at_3": 0.7361111111111112
+    },
+    "Hybrid": {
+      "hit_rate_at_3": 0.9166666666666666,
+      "mrr_at_3": 0.875
+    }
+  },
+  "runs": {
+    "TF-IDF": [
+      {
+        "query_id": "q01",
+        "type": "exact",
+        "query": "What is the principle of transmissibility?",
+        "relevant_doc_ids": [
+          "doc_04"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_04",
+            "score": 0.5622232903752419
+          },
+          {
+            "doc_id": "doc_01",
+            "score": 0.0
+          },
+          {
+            "doc_id": "doc_02",
+            "score": 0.0
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q02",
+        "type": "exact",
+        "query": "How does the parallelogram law combine two force vectors?",
+        "relevant_doc_ids": [
+          "doc_06"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_06",
+            "score": 0.4963160581398558
+          },
+          {
+            "doc_id": "doc_05",
+            "score": 0.28583252814720833
+          },
+          {
+            "doc_id": "doc_18",
+            "score": 0.1327622894183611
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q03",
+        "type": "exact",
+        "query": "Define the moment arm as the perpendicular distance.",
+        "relevant_doc_ids": [
+          "doc_19"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_19",
+            "score": 0.5538011852953537
+          },
+          {
+            "doc_id": "doc_23",
+            "score": 0.15492359909914016
+          },
+          {
+            "doc_id": "doc_27",
+            "score": 0.07559454490854484
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q04",
+        "type": "exact",
+        "query": "What is Varignon's theorem?",
+        "relevant_doc_ids": [
+          "doc_22"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_22",
+            "score": 0.6612614417594331
+          },
+          {
+            "doc_id": "doc_01",
+            "score": 0.0
+          },
+          {
+            "doc_id": "doc_02",
+            "score": 0.0
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q05",
+        "type": "paraphrase",
+        "query": "How can I find the turning effect of a push around a hinge?",
+        "relevant_doc_ids": [
+          "doc_18",
+          "doc_19"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_02",
+            "score": 0.11226733983026131
+          },
+          {
+            "doc_id": "doc_03",
+            "score": 0.10738728469728358
+          },
+          {
+            "doc_id": "doc_14",
+            "score": 0.07750030892831188
+          }
+        ],
+        "first_relevant_rank": null,
+        "hit_at_3": false,
+        "reciprocal_rank_at_3": 0.0
+      },
+      {
+        "query_id": "q06",
+        "type": "paraphrase",
+        "query": "Break one force into perpendicular horizontal and vertical parts.",
+        "relevant_doc_ids": [
+          "doc_17",
+          "doc_15"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_17",
+            "score": 0.21939857662639936
+          },
+          {
+            "doc_id": "doc_23",
+            "score": 0.10857845024930371
+          },
+          {
+            "doc_id": "doc_19",
+            "score": 0.0904247897319533
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q07",
+        "type": "paraphrase",
+        "query": "Replace many applied loads with one equivalent overall load.",
+        "relevant_doc_ids": [
+          "doc_14",
+          "doc_26"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_14",
+            "score": 0.1251845554220236
+          },
+          {
+            "doc_id": "doc_25",
+            "score": 0.12475548201892896
+          },
+          {
+            "doc_id": "doc_19",
+            "score": 0.10509268536511464
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q08",
+        "type": "paraphrase",
+        "query": "A pair of equal opposite pushes creates rotation without translation.",
+        "relevant_doc_ids": [
+          "doc_23"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_23",
+            "score": 0.263267408975448
+          },
+          {
+            "doc_id": "doc_19",
+            "score": 0.08319815974428685
+          },
+          {
+            "doc_id": "doc_22",
+            "score": 0.08305044592536691
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q09",
+        "type": "technical",
+        "query": "Find the projection of a force onto a direction using the dot product.",
+        "relevant_doc_ids": [
+          "doc_29"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_29",
+            "score": 0.432014619561629
+          },
+          {
+            "doc_id": "doc_28",
+            "score": 0.16060146903598504
+          },
+          {
+            "doc_id": "doc_27",
+            "score": 0.138995137034344
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q10",
+        "type": "technical",
+        "query": "Represent a spatial force with direction cosines and unit vectors.",
+        "relevant_doc_ids": [
+          "doc_27"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_27",
+            "score": 0.37014212939472596
+          },
+          {
+            "doc_id": "doc_28",
+            "score": 0.19046805598638003
+          },
+          {
+            "doc_id": "doc_29",
+            "score": 0.10671867304581902
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q11",
+        "type": "ambiguous",
+        "query": "When can a force be moved without changing its effect?",
+        "relevant_doc_ids": [
+          "doc_04",
+          "doc_24",
+          "doc_25"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_24",
+            "score": 0.27348307653591897
+          },
+          {
+            "doc_id": "doc_03",
+            "score": 0.09772848664977633
+          },
+          {
+            "doc_id": "doc_26",
+            "score": 0.07112089720068018
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q12",
+        "type": "technical",
+        "query": "How do nonconcurrent forces in one plane get reduced to a resultant and a couple?",
+        "relevant_doc_ids": [
+          "doc_12",
+          "doc_26"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_26",
+            "score": 0.3072859175060026
+          },
+          {
+            "doc_id": "doc_12",
+            "score": 0.1894036668306005
+          },
+          {
+            "doc_id": "doc_30",
+            "score": 0.15281567455483314
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      }
+    ],
+    "Semantic": [
+      {
+        "query_id": "q01",
+        "type": "exact",
+        "query": "What is the principle of transmissibility?",
+        "relevant_doc_ids": [
+          "doc_04"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_04",
+            "score": 0.8300166130065918
+          },
+          {
+            "doc_id": "doc_25",
+            "score": 0.2581310272216797
+          },
+          {
+            "doc_id": "doc_15",
+            "score": 0.20301979780197144
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q02",
+        "type": "exact",
+        "query": "How does the parallelogram law combine two force vectors?",
+        "relevant_doc_ids": [
+          "doc_06"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_06",
+            "score": 0.8770888447761536
+          },
+          {
+            "doc_id": "doc_05",
+            "score": 0.6898336410522461
+          },
+          {
+            "doc_id": "doc_10",
+            "score": 0.6443239450454712
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q03",
+        "type": "exact",
+        "query": "Define the moment arm as the perpendicular distance.",
+        "relevant_doc_ids": [
+          "doc_19"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_19",
+            "score": 0.8472157716751099
+          },
+          {
+            "doc_id": "doc_18",
+            "score": 0.6311273574829102
+          },
+          {
+            "doc_id": "doc_21",
+            "score": 0.6257612705230713
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q04",
+        "type": "exact",
+        "query": "What is Varignon's theorem?",
+        "relevant_doc_ids": [
+          "doc_22"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_22",
+            "score": 0.6768397688865662
+          },
+          {
+            "doc_id": "doc_07",
+            "score": 0.12119413912296295
+          },
+          {
+            "doc_id": "doc_11",
+            "score": 0.11829359829425812
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q05",
+        "type": "paraphrase",
+        "query": "How can I find the turning effect of a push around a hinge?",
+        "relevant_doc_ids": [
+          "doc_18",
+          "doc_19"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_20",
+            "score": 0.25841715931892395
+          },
+          {
+            "doc_id": "doc_16",
+            "score": 0.2541202902793884
+          },
+          {
+            "doc_id": "doc_30",
+            "score": 0.2222505658864975
+          }
+        ],
+        "first_relevant_rank": null,
+        "hit_at_3": false,
+        "reciprocal_rank_at_3": 0.0
+      },
+      {
+        "query_id": "q06",
+        "type": "paraphrase",
+        "query": "Break one force into perpendicular horizontal and vertical parts.",
+        "relevant_doc_ids": [
+          "doc_17",
+          "doc_15"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_16",
+            "score": 0.5852130651473999
+          },
+          {
+            "doc_id": "doc_17",
+            "score": 0.5463039875030518
+          },
+          {
+            "doc_id": "doc_05",
+            "score": 0.5259144306182861
+          }
+        ],
+        "first_relevant_rank": 2,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 0.5
+      },
+      {
+        "query_id": "q07",
+        "type": "paraphrase",
+        "query": "Replace many applied loads with one equivalent overall load.",
+        "relevant_doc_ids": [
+          "doc_14",
+          "doc_26"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_25",
+            "score": 0.24990233778953552
+          },
+          {
+            "doc_id": "doc_26",
+            "score": 0.21569746732711792
+          },
+          {
+            "doc_id": "doc_05",
+            "score": 0.15106016397476196
+          }
+        ],
+        "first_relevant_rank": 2,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 0.5
+      },
+      {
+        "query_id": "q08",
+        "type": "paraphrase",
+        "query": "A pair of equal opposite pushes creates rotation without translation.",
+        "relevant_doc_ids": [
+          "doc_23"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_23",
+            "score": 0.5850402116775513
+          },
+          {
+            "doc_id": "doc_24",
+            "score": 0.49673718214035034
+          },
+          {
+            "doc_id": "doc_25",
+            "score": 0.4394392967224121
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q09",
+        "type": "technical",
+        "query": "Find the projection of a force onto a direction using the dot product.",
+        "relevant_doc_ids": [
+          "doc_29"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_29",
+            "score": 0.7051564455032349
+          },
+          {
+            "doc_id": "doc_05",
+            "score": 0.42281395196914673
+          },
+          {
+            "doc_id": "doc_17",
+            "score": 0.4173451066017151
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q10",
+        "type": "technical",
+        "query": "Represent a spatial force with direction cosines and unit vectors.",
+        "relevant_doc_ids": [
+          "doc_27"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_27",
+            "score": 0.7003729343414307
+          },
+          {
+            "doc_id": "doc_28",
+            "score": 0.6377202868461609
+          },
+          {
+            "doc_id": "doc_05",
+            "score": 0.6065732836723328
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q11",
+        "type": "ambiguous",
+        "query": "When can a force be moved without changing its effect?",
+        "relevant_doc_ids": [
+          "doc_04",
+          "doc_24",
+          "doc_25"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_01",
+            "score": 0.5391198396682739
+          },
+          {
+            "doc_id": "doc_25",
+            "score": 0.5016568899154663
+          },
+          {
+            "doc_id": "doc_04",
+            "score": 0.4552139341831207
+          }
+        ],
+        "first_relevant_rank": 2,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 0.5
+      },
+      {
+        "query_id": "q12",
+        "type": "technical",
+        "query": "How do nonconcurrent forces in one plane get reduced to a resultant and a couple?",
+        "relevant_doc_ids": [
+          "doc_12",
+          "doc_26"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_23",
+            "score": 0.6200000047683716
+          },
+          {
+            "doc_id": "doc_10",
+            "score": 0.6015333533287048
+          },
+          {
+            "doc_id": "doc_26",
+            "score": 0.5893568396568298
+          }
+        ],
+        "first_relevant_rank": 3,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 0.3333333333333333
+      }
+    ],
+    "Hybrid": [
+      {
+        "query_id": "q01",
+        "type": "exact",
+        "query": "What is the principle of transmissibility?",
+        "relevant_doc_ids": [
+          "doc_04"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_04",
+            "score": 1.0
+          },
+          {
+            "doc_id": "doc_25",
+            "score": 0.141409233212471
+          },
+          {
+            "doc_id": "doc_15",
+            "score": 0.1068527102470398
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q02",
+        "type": "exact",
+        "query": "How does the parallelogram law combine two force vectors?",
+        "relevant_doc_ids": [
+          "doc_06"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_06",
+            "score": 1.0
+          },
+          {
+            "doc_id": "doc_05",
+            "score": 0.659525115361595
+          },
+          {
+            "doc_id": "doc_16",
+            "score": 0.36298486142626035
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q03",
+        "type": "exact",
+        "query": "Define the moment arm as the perpendicular distance.",
+        "relevant_doc_ids": [
+          "doc_19"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_19",
+            "score": 1.0
+          },
+          {
+            "doc_id": "doc_18",
+            "score": 0.4129875050604319
+          },
+          {
+            "doc_id": "doc_21",
+            "score": 0.39417237499484864
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q04",
+        "type": "exact",
+        "query": "What is Varignon's theorem?",
+        "relevant_doc_ids": [
+          "doc_22"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_22",
+            "score": 1.0
+          },
+          {
+            "doc_id": "doc_07",
+            "score": 0.13519538938999176
+          },
+          {
+            "doc_id": "doc_11",
+            "score": 0.1332910656929016
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q05",
+        "type": "paraphrase",
+        "query": "How can I find the turning effect of a push around a hinge?",
+        "relevant_doc_ids": [
+          "doc_18",
+          "doc_19"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_02",
+            "score": 0.9195879697799683
+          },
+          {
+            "doc_id": "doc_03",
+            "score": 0.770299858583094
+          },
+          {
+            "doc_id": "doc_24",
+            "score": 0.7117428749775754
+          }
+        ],
+        "first_relevant_rank": null,
+        "hit_at_3": false,
+        "reciprocal_rank_at_3": 0.0
+      },
+      {
+        "query_id": "q06",
+        "type": "paraphrase",
+        "query": "Break one force into perpendicular horizontal and vertical parts.",
+        "relevant_doc_ids": [
+          "doc_17",
+          "doc_15"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_17",
+            "score": 0.9534369707107544
+          },
+          {
+            "doc_id": "doc_16",
+            "score": 0.6834004722199397
+          },
+          {
+            "doc_id": "doc_23",
+            "score": 0.5352350026375012
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q07",
+        "type": "paraphrase",
+        "query": "Replace many applied loads with one equivalent overall load.",
+        "relevant_doc_ids": [
+          "doc_14",
+          "doc_26"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_25",
+            "score": 0.9982862366621499
+          },
+          {
+            "doc_id": "doc_14",
+            "score": 0.82326540350914
+          },
+          {
+            "doc_id": "doc_19",
+            "score": 0.4995421538597669
+          }
+        ],
+        "first_relevant_rank": 2,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 0.5
+      },
+      {
+        "query_id": "q08",
+        "type": "paraphrase",
+        "query": "A pair of equal opposite pushes creates rotation without translation.",
+        "relevant_doc_ids": [
+          "doc_23"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_23",
+            "score": 1.0
+          },
+          {
+            "doc_id": "doc_25",
+            "score": 0.49763463850149936
+          },
+          {
+            "doc_id": "doc_24",
+            "score": 0.4035841226577759
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q09",
+        "type": "technical",
+        "query": "Find the projection of a force onto a direction using the dot product.",
+        "relevant_doc_ids": [
+          "doc_29"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_29",
+            "score": 1.0
+          },
+          {
+            "doc_id": "doc_28",
+            "score": 0.4340889566151215
+          },
+          {
+            "doc_id": "doc_27",
+            "score": 0.41075129991392334
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q10",
+        "type": "technical",
+        "query": "Represent a spatial force with direction cosines and unit vectors.",
+        "relevant_doc_ids": [
+          "doc_27"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_27",
+            "score": 1.0
+          },
+          {
+            "doc_id": "doc_28",
+            "score": 0.6914027413824299
+          },
+          {
+            "doc_id": "doc_05",
+            "score": 0.46859755210097087
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q11",
+        "type": "ambiguous",
+        "query": "When can a force be moved without changing its effect?",
+        "relevant_doc_ids": [
+          "doc_04",
+          "doc_24",
+          "doc_25"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_24",
+            "score": 0.8353525102138519
+          },
+          {
+            "doc_id": "doc_03",
+            "score": 0.5472183454787389
+          },
+          {
+            "doc_id": "doc_01",
+            "score": 0.5468972679723989
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      },
+      {
+        "query_id": "q12",
+        "type": "technical",
+        "query": "How do nonconcurrent forces in one plane get reduced to a resultant and a couple?",
+        "relevant_doc_ids": [
+          "doc_12",
+          "doc_26"
+        ],
+        "rankings": [
+          {
+            "doc_id": "doc_26",
+            "score": 0.970713198184967
+          },
+          {
+            "doc_id": "doc_12",
+            "score": 0.6890224339413857
+          },
+          {
+            "doc_id": "doc_10",
+            "score": 0.6760477708518668
+          }
+        ],
+        "first_relevant_rank": 1,
+        "hit_at_3": true,
+        "reciprocal_rank_at_3": 1.0
+      }
+    ]
+  }
+}

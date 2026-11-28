@@ -1,0 +1,37 @@
+﻿system,query_id,query_type,query,relevant_doc_ids,rank1,score1,rank2,score2,rank3,score3,first_relevant_rank,hit_at_3,reciprocal_rank_at_3
+TF-IDF,q01,exact,What is the principle of transmissibility?,doc_04,doc_04,0.562223,doc_01,0.000000,doc_02,0.000000,1,True,1.000000
+TF-IDF,q02,exact,How does the parallelogram law combine two force vectors?,doc_06,doc_06,0.496316,doc_05,0.285833,doc_18,0.132762,1,True,1.000000
+TF-IDF,q03,exact,Define the moment arm as the perpendicular distance.,doc_19,doc_19,0.553801,doc_23,0.154924,doc_27,0.075595,1,True,1.000000
+TF-IDF,q04,exact,What is Varignon's theorem?,doc_22,doc_22,0.661261,doc_01,0.000000,doc_02,0.000000,1,True,1.000000
+TF-IDF,q05,paraphrase,How can I find the turning effect of a push around a hinge?,"doc_18,doc_19",doc_02,0.112267,doc_03,0.107387,doc_14,0.077500,,False,0.000000
+TF-IDF,q06,paraphrase,Break one force into perpendicular horizontal and vertical parts.,"doc_17,doc_15",doc_17,0.219399,doc_23,0.108578,doc_19,0.090425,1,True,1.000000
+TF-IDF,q07,paraphrase,Replace many applied loads with one equivalent overall load.,"doc_14,doc_26",doc_14,0.125185,doc_25,0.124755,doc_19,0.105093,1,True,1.000000
+TF-IDF,q08,paraphrase,A pair of equal opposite pushes creates rotation without translation.,doc_23,doc_23,0.263267,doc_19,0.083198,doc_22,0.083050,1,True,1.000000
+TF-IDF,q09,technical,Find the projection of a force onto a direction using the dot product.,doc_29,doc_29,0.432015,doc_28,0.160601,doc_27,0.138995,1,True,1.000000
+TF-IDF,q10,technical,Represent a spatial force with direction cosines and unit vectors.,doc_27,doc_27,0.370142,doc_28,0.190468,doc_29,0.106719,1,True,1.000000
+TF-IDF,q11,ambiguous,When can a force be moved without changing its effect?,"doc_04,doc_24,doc_25",doc_24,0.273483,doc_03,0.097728,doc_26,0.071121,1,True,1.000000
+TF-IDF,q12,technical,How do nonconcurrent forces in one plane get reduced to a resultant and a couple?,"doc_12,doc_26",doc_26,0.307286,doc_12,0.189404,doc_30,0.152816,1,True,1.000000
+Semantic,q01,exact,What is the principle of transmissibility?,doc_04,doc_04,0.830017,doc_25,0.258131,doc_15,0.203020,1,True,1.000000
+Semantic,q02,exact,How does the parallelogram law combine two force vectors?,doc_06,doc_06,0.877089,doc_05,0.689834,doc_10,0.644324,1,True,1.000000
+Semantic,q03,exact,Define the moment arm as the perpendicular distance.,doc_19,doc_19,0.847216,doc_18,0.631127,doc_21,0.625761,1,True,1.000000
+Semantic,q04,exact,What is Varignon's theorem?,doc_22,doc_22,0.676840,doc_07,0.121194,doc_11,0.118294,1,True,1.000000
+Semantic,q05,paraphrase,How can I find the turning effect of a push around a hinge?,"doc_18,doc_19",doc_20,0.258417,doc_16,0.254120,doc_30,0.222251,,False,0.000000
+Semantic,q06,paraphrase,Break one force into perpendicular horizontal and vertical parts.,"doc_17,doc_15",doc_16,0.585213,doc_17,0.546304,doc_05,0.525914,2,True,0.500000
+Semantic,q07,paraphrase,Replace many applied loads with one equivalent overall load.,"doc_14,doc_26",doc_25,0.249902,doc_26,0.215697,doc_05,0.151060,2,True,0.500000
+Semantic,q08,paraphrase,A pair of equal opposite pushes creates rotation without translation.,doc_23,doc_23,0.585040,doc_24,0.496737,doc_25,0.439439,1,True,1.000000
+Semantic,q09,technical,Find the projection of a force onto a direction using the dot product.,doc_29,doc_29,0.705156,doc_05,0.422814,doc_17,0.417345,1,True,1.000000
+Semantic,q10,technical,Represent a spatial force with direction cosines and unit vectors.,doc_27,doc_27,0.700373,doc_28,0.637720,doc_05,0.606573,1,True,1.000000
+Semantic,q11,ambiguous,When can a force be moved without changing its effect?,"doc_04,doc_24,doc_25",doc_01,0.539120,doc_25,0.501657,doc_04,0.455214,2,True,0.500000
+Semantic,q12,technical,How do nonconcurrent forces in one plane get reduced to a resultant and a couple?,"doc_12,doc_26",doc_23,0.620000,doc_10,0.601533,doc_26,0.589357,3,True,0.333333
+Hybrid,q01,exact,What is the principle of transmissibility?,doc_04,doc_04,1.000000,doc_25,0.141409,doc_15,0.106853,1,True,1.000000
+Hybrid,q02,exact,How does the parallelogram law combine two force vectors?,doc_06,doc_06,1.000000,doc_05,0.659525,doc_16,0.362985,1,True,1.000000
+Hybrid,q03,exact,Define the moment arm as the perpendicular distance.,doc_19,doc_19,1.000000,doc_18,0.412988,doc_21,0.394172,1,True,1.000000
+Hybrid,q04,exact,What is Varignon's theorem?,doc_22,doc_22,1.000000,doc_07,0.135195,doc_11,0.133291,1,True,1.000000
+Hybrid,q05,paraphrase,How can I find the turning effect of a push around a hinge?,"doc_18,doc_19",doc_02,0.919588,doc_03,0.770300,doc_24,0.711743,,False,0.000000
+Hybrid,q06,paraphrase,Break one force into perpendicular horizontal and vertical parts.,"doc_17,doc_15",doc_17,0.953437,doc_16,0.683400,doc_23,0.535235,1,True,1.000000
+Hybrid,q07,paraphrase,Replace many applied loads with one equivalent overall load.,"doc_14,doc_26",doc_25,0.998286,doc_14,0.823265,doc_19,0.499542,2,True,0.500000
+Hybrid,q08,paraphrase,A pair of equal opposite pushes creates rotation without translation.,doc_23,doc_23,1.000000,doc_25,0.497635,doc_24,0.403584,1,True,1.000000
+Hybrid,q09,technical,Find the projection of a force onto a direction using the dot product.,doc_29,doc_29,1.000000,doc_28,0.434089,doc_27,0.410751,1,True,1.000000
+Hybrid,q10,technical,Represent a spatial force with direction cosines and unit vectors.,doc_27,doc_27,1.000000,doc_28,0.691403,doc_05,0.468598,1,True,1.000000
+Hybrid,q11,ambiguous,When can a force be moved without changing its effect?,"doc_04,doc_24,doc_25",doc_24,0.835353,doc_03,0.547218,doc_01,0.546897,1,True,1.000000
+Hybrid,q12,technical,How do nonconcurrent forces in one plane get reduced to a resultant and a couple?,"doc_12,doc_26",doc_26,0.970713,doc_12,0.689022,doc_10,0.676048,1,True,1.000000

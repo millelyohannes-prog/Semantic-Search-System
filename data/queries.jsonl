@@ -1,0 +1,12 @@
+{"query_id":"q01","type":"exact","query":"What is the principle of transmissibility?","relevant_doc_ids":["doc_04"]}
+{"query_id":"q02","type":"exact","query":"How does the parallelogram law combine two force vectors?","relevant_doc_ids":["doc_06"]}
+{"query_id":"q03","type":"exact","query":"Define the moment arm as the perpendicular distance.","relevant_doc_ids":["doc_19"]}
+{"query_id":"q04","type":"exact","query":"What is Varignon's theorem?","relevant_doc_ids":["doc_22"]}
+{"query_id":"q05","type":"paraphrase","query":"How can I find the turning effect of a push around a hinge?","relevant_doc_ids":["doc_18","doc_19"]}
+{"query_id":"q06","type":"paraphrase","query":"Break one force into perpendicular horizontal and vertical parts.","relevant_doc_ids":["doc_17","doc_15"]}
+{"query_id":"q07","type":"paraphrase","query":"Replace many applied loads with one equivalent overall load.","relevant_doc_ids":["doc_14","doc_26"]}
+{"query_id":"q08","type":"paraphrase","query":"A pair of equal opposite pushes creates rotation without translation.","relevant_doc_ids":["doc_23"]}
+{"query_id":"q09","type":"technical","query":"Find the projection of a force onto a direction using the dot product.","relevant_doc_ids":["doc_29"]}
+{"query_id":"q10","type":"technical","query":"Represent a spatial force with direction cosines and unit vectors.","relevant_doc_ids":["doc_27"]}
+{"query_id":"q11","type":"ambiguous","query":"When can a force be moved without changing its effect?","relevant_doc_ids":["doc_04","doc_24","doc_25"]}
+{"query_id":"q12","type":"technical","query":"How do nonconcurrent forces in one plane get reduced to a resultant and a couple?","relevant_doc_ids":["doc_12","doc_26"]}
