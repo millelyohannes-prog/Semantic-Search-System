@@ -2,7 +2,7 @@
 
 ## Dataset and method
 
-The collection is the user's existing 30-line JSONL dataset, *Engineering Mechanics I - Chapter 2: Force Systems*. It covers force definitions and classification, vector addition and resolution, moments and couples, and 3D force systems. The implementation leaves `data/chapter2.jsonl` unchanged and validates its 30 unique IDs and the fields `id`, `topic`, `dimension`, and `text`.
+The collection is my custom mechanics note from my university coursework as a 30-line JSONL dataset, *Engineering Mechanics I - Chapter 2: Force Systems*. It covers force definitions and classification, vector addition and resolution, moments and couples, and 3D force systems. 
 
 Twelve evaluation queries are listed with their relevance labels in `data/queries.jsonl`, before any evaluation results are produced. They cover exact terminology, paraphrased wording, technical terminology, and ambiguity. Every approach uses the same documents, query strings, and labels. Document topics are prepended to their text as search context; their original text remains unchanged.
 
@@ -54,21 +54,4 @@ Hybrid improves MRR by 0.139 over semantic search, while leaving Hit Rate@3 unch
 
 On this short collection and fixed query set, TF-IDF is the strongest measured system by MRR, while semantic search handles some paraphrases but fails on at least one domain-specific wording gap. The hybrid brings semantic MRR closer to the keyword baseline but does not surpass it. These results should be read as an inspectable class project experiment, not a general claim that one retrieval approach is best. The exact results can be regenerated with `python run_experiments.py`.
 
-## Presentation outline (10-15 minutes) and Q&A
 
-1. **Purpose and search problem (1 minute):** Why phrase mismatch makes retrieval difficult.
-2. **The collection (1 minute):** 30 existing force-systems documents; fields, IDs, and topic coverage.
-3. **The two baselines (3 minutes):** TF-IDF term weighting and cosine ranking; semantic embeddings and normalized dot product.
-4. **Evaluation design (2 minutes):** 12 fixed queries, exact/paraphrased/technical/ambiguous types, labels set before scoring, and definitions of Hit Rate@3 and MRR@3.
-5. **Results (2 minutes):** Comparison table and what equal hit rate but different MRR means.
-6. **Failure cases (2 minutes):** q05 paraphrase miss and q12 related-concept competition; show actual top results.
-7. **Hybrid experiment and takeaway (1-2 minutes):** Equal score blend, result relative to both baselines, and trade-offs.
-8. **Reproduction and Q&A (1-3 minutes):** `python run_experiments.py`; discuss labels, model choice, scaling, dataset size, and next tests.
-
-### Likely Q&A points
-
-- **Why did TF-IDF win here?** Most labels use close technical terminology, which rewards exact vocabulary overlap; the collection and query set are also small.
-- **Why use embeddings at all?** They capture related wording in some queries, though this model missed the “turning effect” case.
-- **What does MRR add?** It distinguishes systems that both hit the top three but place the first useful item at different ranks.
-- **Why did hybrid not win?** A 50/50 normalized blend can dilute strong lexical matches; the single paraphrase miss was shared by all methods.
-- **What should be tried next?** Add and label more queries, then test domain-specific query expansion or a reranker without changing the document collection.
